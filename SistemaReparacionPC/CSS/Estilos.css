@@ -1,0 +1,118 @@
+﻿/* RESET BÁSICO */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* FONDO GENERAL */
+body {
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* CONTENEDOR FORMULARIOS */
+form {
+    width: 420px;
+    margin: 60px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* TÍTULOS */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* LABELS */
+label {
+    font-weight: 600;
+    color: #555;
+}
+
+/* INPUTS */
+input[type=text],
+input[type=password],
+input[type=number] {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0 15px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: border 0.3s;
+}
+
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* BOTONES */
+button,
+input[type=submit],
+.aspNetButton {
+    width: 100%;
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover,
+input[type=submit]:hover {
+    background: #0056b3;
+}
+
+/* MENSAJES */
+.mensaje-error {
+    color: #d9534f;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.mensaje-ok {
+    color: #28a745;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* GRIDVIEW */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f1f1f1;
+}
+
+/* LINKS */
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
